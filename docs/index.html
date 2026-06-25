@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Project — Server</title>
+  <style>
+    :root{--bg:#f7fafc;--card:#fff;--accent:#2563eb;--text:#0f172a}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;background:var(--bg);color:var(--text)}
+    header{background:linear-gradient(90deg,#ffffffcc,#f0f9ff);padding:28px 16px;box-shadow:0 1px 0 rgba(0,0,0,.04)}
+    .container{max-width:960px;margin:0 auto;padding:20px}
+    h1{margin:.2rem 0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:20px}
+    .card{background:var(--card);padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+    footer{margin-top:28px;padding:20px;text-align:center;color:#6b7280;font-size:14px}
+    a.cta{display:inline-block;background:var(--accent);color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none}
+    @media (prefers-color-scheme:dark){
+      :root{--bg:#0b1220;--card:#071024;--accent:#3b82f6;--text:#e6eef8}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Your Project — Server</h1>
+      <p>Short tagline: Describe what this project does in one line.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="grid">
+      <article class="card">
+        <h2>About</h2>
+        <p>Explain the project's purpose, features, and how to get started.</p>
+      </article>
+
+      <article class="card">
+        <h2>Documentation</h2>
+        <p>Link to README or API docs. Example: <a href="/README.md">README</a></p>
+      </article>
+
+      <article class="card">
+        <h2>Deploy</h2>
+        <p>Instructions on deploying the Server, endpoints, and configuration.</p>
+      </article>
+    </section>
+
+    <section style="margin-top:28px">
+      <a class="cta" href="#">Get started</a>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Your Name — <small>sthembisok18-netizen/Server</small>
+    </footer>
+  </main>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
